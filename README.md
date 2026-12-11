@@ -327,3 +327,19 @@ Built with Python, scikit-learn, and a lot of coffee ☕
 ---
 
 *If this project helped you, please consider giving it a ⭐ on GitHub!*
+
+
+---
+
+## Validation and engineering roadmap
+
+Treat automatically generated churn labels as proxies; validate performance only against observed outcomes, with time-aware splits and baselines.
+
+The items below are planned improvements, **not completed or verified results**.
+
+- [ ] Test setup in a clean environment and document exact run commands.
+- [ ] Add automated tests for core behavior and common errors.
+- [ ] Document dataset/source provenance and representative sample output.
+- [ ] Publish reproducible evaluation metrics or explain why they are not applicable.
+- [ ] Add a screenshot or demo and document limitations.
+- [ ] Keep secrets and generated artifacts out of version control.
